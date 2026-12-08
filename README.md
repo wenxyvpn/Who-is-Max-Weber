@@ -21,9 +21,9 @@ Este repositório foi criado para **armazenar e divulgar a evolução dos meus p
 
 ## ▶️ Como ver o site
 
-Baixe o repositório e abra o arquivo `index.html` no navegador, ou acesse a versão publicada pelo GitHub Pages.
+Baixe o repositório e abra o arquivo `index.html` no navegador. Recomendo Firefox..
 
-## 🚀 Próximos passos
+## 🚀 Meus Próximos passos
 
 - [ ] Adicionar JavaScript (quiz sobre o conteúdo)
 - [ ] Criar modo escuro
@@ -31,4 +31,6 @@ Baixe o repositório e abra o arquivo `index.html` no navegador, ou acesse a ver
 
 ---
 
-Feito com 💻 por um iniciante em programação.
+Feito por um mero iniciante em programação.
+
+
